@@ -11,13 +11,14 @@ The new system will be a place where GDX administrators can add, manage and clos
 | [Timeline](Timeline)                                                                                                                                                                                                                  
 | [Development](Development)                                                                                                     
 | [Questions](Questions)                                                                                                      
-| [Application Workflow](Workflow)                                                                                          
+| [Application Workflow](Workflow)   
+| [User Roles and Permissions](User Roles and Permissions)                                                                                       
 | [Architecture](Architecture)                                                                                                           
 | [DevOps](DevOps)                                                           
 | [Security](Security)                                                                                                  
 | [Infrastructure](Infrastructure)                                                                                  
 | [API](API)    
-| [User Roles and Permissions](User Roles and Permissions)                                                             
+                                                          
  
 
 
