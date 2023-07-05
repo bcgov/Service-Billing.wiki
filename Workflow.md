@@ -3,6 +3,9 @@ The Billing System is a billing services aggregation system that takes in billin
 ## Flowchart
 
 ## Inputs
+
+There are various data types that are required in order to provide accurate quarterly billing information that will ultimately make up the Journal Voucher entries and be charged to the client. 
+
  Data                        | Description                                                                   |
 | -------------------------- | ----------------------------------------------------------------------------- |
 | Client Intake Data         | Information about the client.                                                 |
@@ -12,6 +15,9 @@ The Billing System is a billing services aggregation system that takes in billin
 
 
 ## Outputs
+
+The main feature of the Billing System is for users to be able to view and run reports so that they can see their quarterly billing charges. 
+
 Feature                      | Description                                                                   |
 | ---------------------------| ------------------------------------------------------------------------------|
 | Reports                    | Admins and clients can view pre-determined reports (see next table)           |
