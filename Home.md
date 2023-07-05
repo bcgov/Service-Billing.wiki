@@ -8,8 +8,7 @@ The new system will be a place where GDX administrators can add, manage and clos
 
 | Subject                                                                                                                                                   |
 | --------------------------------------------------------------------------- | 
-| [Timeline](Timeline)                                                                                                                  
-| [Get Started]                                                                                                  
+| [Timeline](Timeline)                                                                                                                                                                                                                  
 | [Development](Development)                                                                                                     
 | [Questions](Questions)                                                                                                      
 | [Application Workflow](Workflow)                                                                                          
