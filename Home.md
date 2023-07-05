@@ -6,6 +6,18 @@ The new system will be a place where GDX administrators can add, manage and clos
 
 ## Table of Contents
 
+| Subject                                                                                                                                                   |
+| --------------------------------------------------------------------------- | 
+| [Timeline](Timeline)                                                                                                                  
+| [Get Started]                                                                                                  
+| [Development](Development)                                                                                                     
+| [Questions](Questions)                                                                                                      
+| [Application Workflow](Workflow)                                                                                          
+| [Architecture](Architecture)                                                                                                           
+| [DevOps](DevOps)                                                           
+| [Security](Security)                                                                                                  
+| [Infrastructure](Infrastructure)                                                                                  
+| [API](API)                                                                 
  
 
 
