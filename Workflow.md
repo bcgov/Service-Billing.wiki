@@ -2,8 +2,8 @@ The Billing System is a billing services aggregation system that takes in billin
 
 ## Flowchart
 
-##Inputs
+## Inputs
 
-##Outputs
+## Outputs
 
-##Administration
+## Administration
