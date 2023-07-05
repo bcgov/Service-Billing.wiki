@@ -4,7 +4,7 @@ The Billing System is a billing services aggregation system that takes in billin
 
 ## Inputs
 
-There are various data types that are required in order to provide accurate quarterly billing information that will ultimately make up the Journal Voucher entries and be charged to the client. 
+There are various data types that are required in order to provide accurate quarterly billing information that will ultimately make up the Journal Voucher (JV) entries and be charged to the client. 
 
  Data                        | Description                                                                   |
 | -------------------------- | ----------------------------------------------------------------------------- |
@@ -16,7 +16,10 @@ There are various data types that are required in order to provide accurate quar
 
 ## Outputs
 
-The main feature of the Billing System is for users to be able to view and run reports so that they can see their quarterly billing charges. 
+Some of the key outputs of the Billing System are:
+*  Financial administrator can run the quarterly billing report to inform the production of a JV. The JV is submitted outside of the billing system.  
+*  Users (administrators and clients) to be able to view and run reports so that they can see their quarterly billing charges. 
+*  All users can search and view client information (with varying permissions levels)
 
 Feature                      | Description                                                                   |
 | ---------------------------| ------------------------------------------------------------------------------|
