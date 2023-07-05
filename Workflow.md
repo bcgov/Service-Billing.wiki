@@ -12,5 +12,13 @@ The Billing System is a billing services aggregation system that takes in billin
 
 
 ## Outputs
+Reports                      | Description                                                                   |
+| -------------------        | ------------------------------------------------------------------------------|
+| All Client Quarterly Report| A report for the current quarter used by the Financial Officer to produce JV's|
+| Current Quarter Report     | A report for the current quarter used by admins and clients                   |
+| Previous Quarter Report    | A report for the current quarter used by admins and clients                   |
+| Yearly Report              | A report for the current quarter used by admins and clients                   |
+| Previous Year Report       | A report for the current quarter used by admins and clients                   |
+| Custom Date Range Report   | A report for the current quarter used by admins and clients                   |
 
 ## Administration
