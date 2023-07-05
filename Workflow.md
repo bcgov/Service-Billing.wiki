@@ -38,3 +38,11 @@ Reports                      | Description                                      
 | Custom Date Range Report   | A report for the current quarter used by admins and clients                   |
 
 ## Administration
+
+Users can manage the Billing System solution through the below features.
+
+Feature                      | Description                                                                    |
+| ---------------------------| -------------------------------------------------------------------------------|
+| User Management            | Administrators can support clients by managing and assisting with user accounts|
+| Report Management          | Administrators can manage global reports. Users can create and manage  reports |
+| Alert Management           | Administrators can manage alerts/notifications                                 |
