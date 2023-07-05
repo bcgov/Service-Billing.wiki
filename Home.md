@@ -12,7 +12,7 @@ The new system will be a place where GDX administrators can add, manage and clos
 | [Development](Development)                                                                                                     
 | [Questions](Questions)                                                                                                      
 | [Application Workflow](Workflow)   
-| [User Roles and Permissions](github.com/bcgov/Service-Billing/wiki/Home/user-roles-and-permissions)                                                                                       
+| [User Roles and Permissions](https://github.com/bcgov/Service-Billing/wiki/User-Roles-and-Permissions)                                                                                       
 | [Architecture](Architecture)                                                                                                           
 | [DevOps](DevOps)                                                           
 | [Security](Security)                                                                                                  
