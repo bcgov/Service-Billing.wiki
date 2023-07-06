@@ -8,16 +8,17 @@ The new system will be a place where GDX administrators can add, manage and clos
 |Subject|                                                                                                                                               
 | --------------------------------------------------------------------------- | 
 |[Product Vision and Goals](https://github.com/bcgov/Service-Billing/wiki/Product-Vision-and-Goals)
-| [Timeline](Timeline)                                                                                                                                                                                                                  
-| [Development](Development)                                                                                                     
+| [Timeline](Timeline)
+| [Product Roadmap](https://github.com/bcgov/Service-Billing/wiki/Product-Roadmap)                                                                                                                                                                                                                                                                                                                      
 | [Questions](Questions)                                                                                                      
 | [Application Workflow](Workflow)   
 | [User Roles and Permissions](https://github.com/bcgov/Service-Billing/wiki/User-Roles-and-Permissions)                                                                                       
-| [Architecture](Architecture)                                                                                                           
+| [Architecture](Architecture)  
+| [Development](Development)                                                                                                            
 | [DevOps](DevOps)                                                           
 | [Security](Security)  
 | [API](API)                                                                                                 
-| [Product Roadmap](https://github.com/bcgov/Service-Billing/wiki/Product-Roadmap)                                                                                  
+                                                                                
    
                                                           
 ## Features 
