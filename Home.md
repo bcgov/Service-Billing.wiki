@@ -17,7 +17,7 @@ The new system will be a place where GDX administrators can add, manage and clos
 | [DevOps](DevOps)                                                           
 | [Security](Security)  
 | [API](API)                                                                                                 
-| [Product Roadmap](Product Roadmap)                                                                                  
+| [Product Roadmap]([Product Roadmap](https://github.com/bcgov/Service-Billing/wiki/Product-Roadmap))                                                                                  
    
                                                           
  
