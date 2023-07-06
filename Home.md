@@ -15,9 +15,10 @@ The new system will be a place where GDX administrators can add, manage and clos
 | [User Roles and Permissions](https://github.com/bcgov/Service-Billing/wiki/User-Roles-and-Permissions)                                                                                       
 | [Architecture](Architecture)                                                                                                           
 | [DevOps](DevOps)                                                           
-| [Security](Security)                                                                                                  
-| [Infrastructure](Infrastructure)                                                                                  
-| [API](API)    
+| [Security](Security)  
+| [API](API)                                                                                                 
+| [Product Roadmap](Product Roadmap)                                                                                  
+   
                                                           
  
 
