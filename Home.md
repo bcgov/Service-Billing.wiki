@@ -5,7 +5,7 @@ The Service Billing system is a key system for how GDX records, manages and ulti
 The new system will be a place where GDX administrators can add, manage and close out client account information as well as run reports showing quarterly billing amounts as well as billing amounts in a date range. Ministry clients will be able to create, view and manage their account information as a "self serve" option.
 
 ## Table of Contents
-|  ### Subject                                                                                                                                               |
+|### Subject |                                                                                                                                               |
 | --------------------------------------------------------------------------- | 
 | [Timeline](Timeline)                                                                                                                                                                                                                  
 | [Development](Development)                                                                                                     
