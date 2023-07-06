@@ -9,8 +9,8 @@ There are three separate groups of users for the Billing System.
 
 Service Billing Role         | Description                               | Permissions
 | -------------------------- | ------------------------------------------|-----------------------------------------------------------------------------|
-| Super Admin                | BCS Dev Team managing app                 |Global permissions to access all account info and reporting functions; Configuration; Edit content|                                                                                           
-| GDX-Admin – Service Owner  | Business areas – DES, ANA, OSS            |
+| Super Admin                | BCS Dev Team managing app                 |Global permissions to access all account info and reporting functions; Configuration; Edit content.|                                                                                           
+| GDX-Admin – Service Owner  | Business areas – DES, ANA, OSS            |Add client account; view/edit client account details; view/run/export all report types|
 | GDX-Admin – Billing Owner  | DMS Financial staff                       |
 | Client Owner               | Clients receiving services                |
 | Client Visitor             | Clients receiving services                |
