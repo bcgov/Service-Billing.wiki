@@ -7,6 +7,7 @@ The new system will be a place where GDX administrators can add, manage and clos
 ## Table of Contents
 |Subject|                                                                                                                                               
 | --------------------------------------------------------------------------- | 
+|[Product Vision and Goals](https://github.com/bcgov/Service-Billing/wiki/Product-Vision-and-Goals)
 | [Timeline](Timeline)                                                                                                                                                                                                                  
 | [Development](Development)                                                                                                     
 | [Questions](Questions)                                                                                                      
