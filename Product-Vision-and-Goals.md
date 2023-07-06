@@ -6,7 +6,8 @@ Increase quarterly revenue for most GDX business areas/services.
 Establish a backlog of prioritized, future enhancements.
 
 
-## Product Vision: An intuitive and easy to use system which supports the workflow for requesting, tracking, managing and billing of services provided by GDX. Client account reflects current services and accuracy of billing is consistent, reliable, and real-time.
+## Product Vision: 
+An intuitive and easy to use system which supports the workflow for requesting, tracking, managing and billing of services provided by GDX. Client account reflects current services and accuracy of billing is consistent, reliable, and real-time.
 
 FOR Ministry Clients & GDX staff
 WHO need to manage, request and ensure proper billing for services.
