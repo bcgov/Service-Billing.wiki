@@ -1,1 +1,2 @@
-[Billing - Roadmap_2023-07-05.pdf](https://github.com/bcgov/Service-Billing/files/11971846/Billing.-.Roadmap_2023-07-05.pdf)
+
+![Billing Roadmap_July 5 2023](https://github.com/bcgov/Service-Billing/assets/14224382/f4ca2b86-40fa-42a7-8865-054a0efeae64)
