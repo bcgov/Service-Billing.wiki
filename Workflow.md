@@ -2,6 +2,16 @@ The Billing System is a billing services aggregation system that takes in billin
 
 ## Flowchart
 
+The user flow can be found in the mural board here: https://app.mural.co/t/gdxdmsworkspace3388/m/gdxdmsworkspace3388/1689272534640/d902c62a6e85f2d4952a1b0674a1e30eede85560?sender=u56af962b6b2b5a5c909d2274 
+
+### Client Workflow
+
+<img width="837" alt="Client Journey" src="https://github.com/bcgov/Service-Billing/assets/14224382/26012c9b-025f-4bf1-9e17-bb9217cf91f8">
+
+### GDX Administrator WorkFlow
+
+<img width="744" alt="Admin Journey" src="https://github.com/bcgov/Service-Billing/assets/14224382/353ea5f2-916f-46c5-80b2-451334f4d010">
+
 ## Inputs
 
 There are various data types that are required in order to provide accurate quarterly billing information that will ultimately make up the Journal Voucher (JV) entries and be charged to the client. 
