@@ -1,2 +1,2 @@
 
-![Billing Roadmap_July 5 2023](https://github.com/bcgov/Service-Billing/assets/14224382/f4ca2b86-40fa-42a7-8865-054a0efeae64)
+<img width="694" alt="Roadmap_July 20" src="https://github.com/bcgov/Service-Billing/assets/14224382/54a6e80e-6476-48f8-98d5-05e1f5db7eb6">
