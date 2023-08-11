@@ -10,7 +10,7 @@ The user flow can be found in the mural board here: https://app.mural.co/t/gdxdm
 
 ### GDX Administrator WorkFlow
 
-<img width="744" alt="Admin Journey" src="https://github.com/bcgov/Service-Billing/assets/14224382/353ea5f2-916f-46c5-80b2-451334f4d010">
+![Admin Journey V2](https://github.com/bcgov/Service-Billing/assets/14224382/41a4d3a2-080d-4232-8a72-ba78a3439735)
 
 ## Inputs
 
