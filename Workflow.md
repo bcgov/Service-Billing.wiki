@@ -8,6 +8,9 @@ The user flow can be found in the mural board here: https://app.mural.co/t/gdxdm
 
 <img width="837" alt="Client Journey" src="https://github.com/bcgov/Service-Billing/assets/14224382/26012c9b-025f-4bf1-9e17-bb9217cf91f8">
 
+<img width="810" alt="Client JourneyV2" src="https://github.com/bcgov/Service-Billing/assets/14224382/5d927dd5-bdbd-4b66-820e-d58f9e5b2872">
+
+
 ### GDX Administrator WorkFlow
 
 ![Admin Journey V2](https://github.com/bcgov/Service-Billing/assets/14224382/41a4d3a2-080d-4232-8a72-ba78a3439735)
