@@ -16,8 +16,9 @@ The new system will be a place where GDX administrators can add, manage and clos
 | [Development](Development)                                                                                                            
 | [DevOps](DevOps)                                                           
 | [Security](Security)  
-| [API](API)                                                                                                 
-| [Status Updates](Status Updates)
+| [API](API)
+| [Status Update](Status Update)                                                                                                  
+
                                                                                  
    
                                                           
